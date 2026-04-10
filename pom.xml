@@ -4,7 +4,7 @@
     <parent>
         <groupId>tigase</groupId>
         <artifactId>tigase-projects-parent</artifactId>
-        <version>1.0.6-SNAPSHOT</version>
+        <version>1.0.7-SNAPSHOT</version>
         <relativePath />
     </parent>
 
@@ -72,29 +72,6 @@
                         <executions>
                             <execution>
                                 <id>output-html</id>
-                                <phase>generate-resources</phase>
-                            </execution>
-                            <execution>
-                                <id>output-docbook</id>
-                                <phase>generate-resources</phase>
-                            </execution>
-                        </executions>
-                    </plugin>
-
-                    <plugin>
-                        <groupId>com.agilejava.docbkx</groupId>
-                        <artifactId>docbkx-maven-plugin</artifactId>
-                        <executions>
-                            <execution>
-                                <id>generate-webhelp</id>
-                                <phase>generate-resources</phase>
-                            </execution>
-                            <execution>
-                                <id>generate-pdf</id>
-                                <phase>generate-resources</phase>
-                            </execution>
-                            <execution>
-                                <id>generate-html</id>
                                 <phase>generate-resources</phase>
                             </execution>
                         </executions>
