@@ -17,6 +17,7 @@
  */
 package tigase.stun;
 
+import tigase.annotations.TigaseDeprecated;
 import tigase.conf.Configurable;
 import tigase.conf.ConfigurationException;
 import tigase.kernel.beans.Bean;
@@ -42,6 +43,8 @@ import java.util.logging.Logger;
 
 @Bean(name = "stun", parent = Kernel.class, active = false)
 @ConfigType(ConfigTypeEnum.DefaultMode)
+@Deprecated
+@TigaseDeprecated(since = "2.1.0", note = "MongoDB support in Tigase is deprecated and will be removed in Tigase XMPP Server 9.0.0")
 public class StunComponent
 		extends AbstractMessageReceiver
 		implements Configurable, StatisticsCollector {
